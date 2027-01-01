@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+<style>.l{animation:k 1.9s infinite}@keyframes k{0%,38%{opacity:1}42%{opacity:.25}47%{opacity:1}53%{opacity:.25}58%,100%{opacity:1}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><radialGradient id="g"><stop offset=".35" stop-color="#ff8a00" stop-opacity=".7"/><stop offset="1" stop-color="#ff8a00" stop-opacity="0"/></radialGradient></defs>
+<circle class="l" cx="12" cy="12" r="12" fill="url(#g)"/>
+<circle cx="12" cy="12" r="6.6" fill="#161b22" stroke="#484f58"/>
+<g class="l"><circle cx="12" cy="12" r="5" fill="#ffb224"/><circle cx="10.5" cy="10.3" r="1.5" fill="#fff" opacity=".7"/></g>
+</svg>
